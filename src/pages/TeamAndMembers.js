@@ -13,7 +13,9 @@ import kamini_photo from "../assets/TeamAndMemebers/Kamini_photo.png";
 import amrit_photo from "../assets/TeamAndMemebers/amrit_photo.jfif";
 import Amit_singh_photo from "../assets/TeamAndMemebers/amit_sing_photo.jfif";
 import pawan_shukla_photo from "../assets/TeamAndMemebers/pawan_shukla_photo.jpeg";
-
+import Aman_verma_photo from "../assets/TeamAndMemebers/Aman_verma.jpeg";
+import Priyanka_photo from "../assets/TeamAndMemebers/Priyanka.jpeg";
+import shubhangi_photo from "../assets/TeamAndMemebers/Shubhangi.jpeg";
 // Import B.Tech student photos
 import vivek_photo from "../assets/TeamAndMemebers/vivek_1.webp";
 import harsh_photo from "../assets/TeamAndMemebers/harshKumar.jpg";
@@ -178,7 +180,27 @@ const TeamAndMembers = () => {
       linkedin:
         "https://www.linkedin.com/in/amitsinghrf/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
     },
-   
+       {
+      name: "Aman Verma",
+      topic: "LNA Design, Matching network, RF IC and Thermal management for high power amplifier",
+      photo: Aman_verma_photo,
+      linkedin:
+        "https://www.linkedin.com/in/aman-verma-7b611a22b",
+    },
+        {
+      name: "Shubhangi",
+      topic: "SiGe BiCmos ,RFIC,GaN MMIC,High Efficiency Power Amplifiers",
+      photo: shubhangi_photo,
+      linkedin:
+        "https://www.linkedin.com/in/shubhangi-awasthi-900659268?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    },
+        {
+      name: "Priyanka Yadav",
+      topic: "Matching Networks, Coaxial technology, RFIC, High Efficiency Power Amplifiers, PCB Designs",
+      photo: Priyanka_photo,
+      linkedin:
+        "https://www.linkedin.com/in/priyanka-yadav-24a492332",
+    },
   ];
 
   const mtechSupervisions = [
